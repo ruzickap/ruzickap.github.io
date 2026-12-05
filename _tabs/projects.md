@@ -42,8 +42,6 @@ order: 4
 
 ## [GitHub Projects](https://github.com/ruzickap/)
 
-[![Dashboard stats of @ruzickap](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=1434387&image_size=auto&color_scheme=dark)](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=1434387)
-
 ### [awsug.cz](https://github.com/awsugcz/awsug.cz)
 
 - Description: Prague AWS User Group Web Pages
