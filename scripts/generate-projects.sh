@@ -51,8 +51,6 @@ order: 4
   and track newly added Homebrew packages and casks
 
 ## [GitHub Projects](https://github.com/ruzickap/)
-
-[![Dashboard stats of @ruzickap](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=1434387&image_size=auto&color_scheme=dark)](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=1434387)
 EOF
 
 while read -r GITHUB_REPOSITORY_TITLE_TMP; do
