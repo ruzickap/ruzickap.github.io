@@ -464,7 +464,7 @@ order: 4
   [![GitHub commit activity](https://img.shields.io/github/commit-activity/y/ruzickap/ansible-role-vmwaretools.svg)](https://github.com/ruzickap/ansible-role-vmwaretools/commits/)
   [![GitHub repo size](https://img.shields.io/github/repo-size/ruzickap/ansible-role-vmwaretools.svg)](https://github.com/ruzickap/ansible-role-vmwaretools)
 
-### [cheatsheet-atom](https://github.com/ruzickap/cheatsheet-atom)
+### [cheatsheet-atom](https://github.com/ruzickap/cheatsheet-atom) (archived)
 
 - Description: Atom Keyboard Shortcuts Cheatsheet
 - Topics: latex, cheatsheet, atom, public, cheatsheet-atom
@@ -500,7 +500,7 @@ order: 4
   [![GitHub commit activity](https://img.shields.io/github/commit-activity/y/ruzickap/cheatsheet-atom.svg)](https://github.com/ruzickap/cheatsheet-atom/commits/)
   [![GitHub repo size](https://img.shields.io/github/repo-size/ruzickap/cheatsheet-atom.svg)](https://github.com/ruzickap/cheatsheet-atom)
 
-### [cheatsheet-macos](https://github.com/ruzickap/cheatsheet-macos)
+### [cheatsheet-macos](https://github.com/ruzickap/cheatsheet-macos) (archived)
 
 - Description: MacOS Keyboard Shortcuts
 - Topics: cheatsheet, latex, macos, public, cheatsheet-mscos
@@ -536,7 +536,7 @@ order: 4
   [![GitHub commit activity](https://img.shields.io/github/commit-activity/y/ruzickap/cheatsheet-macos.svg)](https://github.com/ruzickap/cheatsheet-macos/commits/)
   [![GitHub repo size](https://img.shields.io/github/repo-size/ruzickap/cheatsheet-macos.svg)](https://github.com/ruzickap/cheatsheet-macos)
 
-### [cheatsheet-systemd](https://github.com/ruzickap/cheatsheet-systemd)
+### [cheatsheet-systemd](https://github.com/ruzickap/cheatsheet-systemd) (archived)
 
 - Description: Cheatsheet for systemd
 - Topics: latex, systemd, cheatsheet-systemd, cheatsheet, public
@@ -572,7 +572,7 @@ order: 4
   [![GitHub commit activity](https://img.shields.io/github/commit-activity/y/ruzickap/cheatsheet-systemd.svg)](https://github.com/ruzickap/cheatsheet-systemd/commits/)
   [![GitHub repo size](https://img.shields.io/github/repo-size/ruzickap/cheatsheet-systemd.svg)](https://github.com/ruzickap/cheatsheet-systemd)
 
-### [cks-notes](https://github.com/ruzickap/cks-notes)
+### [cks-notes](https://github.com/ruzickap/cks-notes) (archived)
 
 - Description: CKS Notes
 - Topics: cks, cks-exam, cks-exam-preparation, k8s, security, k8s-security,
@@ -613,7 +613,7 @@ order: 4
 - Description: Container image scans
 - Website: <https://ruzickap.github.io/container-image-scans/>
 - Topics: container, container-image, container-security, cve, image, public,
-  security, vulnerability
+  security, vulnerability, ai-generated
 
 [![GitHub release](https://img.shields.io/github/v/release/ruzickap/container-image-scans.svg)](https://github.com/ruzickap/container-image-scans/releases/latest)
 [![GitHub release date](https://img.shields.io/github/release-date/ruzickap/container-image-scans.svg)](https://github.com/ruzickap/container-image-scans/releases)
