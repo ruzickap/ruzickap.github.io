@@ -41,4 +41,5 @@ jobs:
           commit-message: "docs: update _tabs/projects.md"
           delete-branch: true
           labels: generate-projects
+          sign-commits: true
           title: "docs: update _tabs/projects.md"
