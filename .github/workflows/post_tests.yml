@@ -69,7 +69,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.3
+          version: 2026.12.5
 
       - name: "${{ inputs.action }} | ${{ inputs.posts }}"
         env:
