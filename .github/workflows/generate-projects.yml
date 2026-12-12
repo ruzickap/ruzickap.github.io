@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
 
       - name: Install rumdl
-        uses: rvben/rumdl@8c360f36fec04dc001084f05b52d739b6ff66764 # v0.3.6
+        uses: rvben/rumdl@73309ec4f5dc4a9676f0b0f9ecab2ce8cb7ce714 # v0.4.1
         with:
           install-only: true
           # renovate: datasource=github-releases depName=rvben/rumdl
