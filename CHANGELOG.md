@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/ruzickap/ruzickap.github.io/compare/v1.2.0...v1.2.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* sign commits created by generate-projects workflow ([#586](https://github.com/ruzickap/ruzickap.github.io/issues/586)) ([5d38619](https://github.com/ruzickap/ruzickap.github.io/commit/5d386191aebb368b270c96d8586c120f1481fcce))
+
 ## [1.2.0](https://github.com/ruzickap/ruzickap.github.io/compare/v1.1.0...v1.2.0) (2026-11-24)
 
 
