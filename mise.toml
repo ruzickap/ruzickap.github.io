@@ -7,7 +7,7 @@
 [tools]
 # keep-sorted start
 fnox = "1.52.0"
-yq = "4.54.3"
+yq = "4.55.1"
 # keep-sorted end
 
 [tools."github:harehare/mq"]
